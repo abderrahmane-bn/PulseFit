@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --bg-color: #000000;
+  --bg-card: #0a0a0a; 
+  --yellow-color: #fef63f;
+  --yellow-dot: #fdf835;
+  --text-primary-color: #ffffff; 
+  --text-sub-color: #d1d5db;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--bg-color);
+}
+
+/* -------- Custom Classes -------- */
+
+/* Headline text */
+.head-text {
+  @apply text-7xl;
+  color: var(--text-primary-color);
+}
+
+/* Subtext */
+.sub-text {
+  @apply text-lg text-center;
+  color: var(--text-sub-color);
+}
+
+/* Coach card */
+.coach-card {
+  @apply bg-white rounded-xl p-6 flex flex-col items-center text-center transition-transform duration-300;
+  background-color: var(--bg-card);
+  box-shadow: 0 4px 10px var(--shadow-card);
+}
+
+.coach-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px var(--shadow-card);
+}
+
+/* Button example */
+.btn-primary {
+  @apply px-6 py-2 rounded-full font-bold text-white;
+  background-color: var(--yellow-color);
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--yellow-dot);
+}
